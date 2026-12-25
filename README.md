@@ -1,3 +1,22 @@
+# simpipe (original Python model)
+
+This repository holds the original simpipe: a cycle-level, multithreaded
+in-order CPU pipeline model in Python, built by David Leon and Yossi Eni
+for their M.Sc. research. It replays instruction traces sampled from gem5
+(FlexCPU, RISC-V) and was used for the thread-scheduling and pipeline
+experiments of that work.
+
+The project continues as **simpipe** at https://github.com/leondavi/simpipe:
+a Rust engine with a Python API and a desktop app, running RISC-V and
+x86-64 programs on in-order and out-of-order cores and an open SIMT GPU.
+simpipe reads the gem5 traces and the parameters of this model
+(`simpipe legacy`, and `simpipe.legacy` in Python), so the experiments
+here can be reproduced on the new engine.
+
+This repository is kept as an archive of the original code and its history.
+
+---
+
 # simpipe
 A flexible CPU Pipeline Simulator. 
 
